@@ -1,0 +1,61 @@
+[comment]: <> (SPDX-License-Identifier: AGPL-3.0)
+
+[comment]: <> (----------------------------------------------------)
+[comment]: <> (Copyright © 2024, 2025, 2026)
+[comment]: <> (            Pellegrino Prevete)
+[comment]: <> (All rights reserved)
+[comment]: <> (----------------------------------------------------)
+
+[comment]: <> (This program is free software: you can redistribute)
+[comment]: <> (it and/or modify it under the terms of the)
+[comment]: <> (GNU Affero General Public License as published)
+[comment]: <> (by the Free Software Foundation, either version)
+[comment]: <> (3 of the License.)
+
+[comment]: <> (This program is distributed in the hope that it)
+[comment]: <> (will be useful, but WITHOUT ANY WARRANTY;)
+[comment]: <> (without even the implied warranty of)
+[comment]: <> (MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.)
+[comment]: <> (See the GNU Affero General Public License)
+[comment]: <> (for more details.)
+
+[comment]: <> (You should have received a copy of the)
+[comment]: <> (GNU Affero General Public License)
+[comment]: <> (with this program.)
+[comment]: <> (If not, see <https://www.gnu.org/licenses/>.)
+
+---
+title: "Crash Bash documentation"
+lang: en
+header-includes:
+  - '<meta property="og:title" content="Crash Bash documentation" />'
+  - '<meta property="og:description" content="Crash Bash library documentation." />'
+  - '<meta property="og:url" content="https://themartiancompany/github.io/crash-bash-docs" />'
+  - '<style>:root { color-scheme: light dark; } body { font-family system-ui sans-serif; max-width: 70ch margin: 2rem auto; padding 0 1rem; } pre, code { background: #8882 padding: .2em .4em; border-radius 4px; }</style>'
+---
+
+# Crash Bash documentation
+
+The Crash Bash library has been written because
+its authors wanted to be able to write full
+GNU Bash command-line software with a brief amount of
+lines.
+
+It includes functions useful to write GNU Bash
+commands which are full-fledged applications
+seamlessly.
+
+In order to minimize the code difference between
+GNU Bash code and Javascript code, the
+[Crash Javascript](
+  https://github.com/themartiancompany/crash-js)
+library has been written as well, which includes
+same Crash Bash functions as well as the missing
+Bash commands/functions counterpart in Javascript.
+
+- [Authors](
+    AUTHORS.rst)
+
+This documentation is released by Pellegrino Prevete under the terms
+of the GNU Affero General Public License
+version 3.
