@@ -27,7 +27,7 @@
 #    If not, see <https://www.gnu.org/licenses/>.
 
 SHELL ?= bash
-_VERSION ?= 0.0.25
+_VERSION ?= 0.0.0.0.1.1
 _PROJECT=crash-bash
 _MAN_DOMAIN ?= $(_PROJECT).docs.humaninstrumentalityproject.org
 _GITHUB_NS ?= themartiancompany
@@ -80,6 +80,8 @@ build-doc:
 	  "media" \
 	  $(DOCS_MD_FILES) \
 	  $(DOCS_RST_FILES) \
+	  *".html" \
+	  *".tags" \
 	  "build"; \
 	cd \
 	  build; \
@@ -93,15 +95,23 @@ build-doc:
 	    "s/.md)/.html)/g" \
 	    -i \
 	    "$${PWD}/$${_file}"; \
+	  cat \
+	    "$${PWD}/$${_file%.md}.tags" \
+	    "$${PWD}/$${_file}" > \
+	    "$${PWD}/$${_file%.md}.web.md"; \
 	  pandoc \
 	    --verbose \
+	    -s \
+	      "$${PWD}/$${_file%.md}.web.md" \
+	    -H \
+	      "$${PWD}/$${_file%.md}.tags.html" \
+	    -H \
+	      "dark-mode.html" \
 	    -V \
 	      title:"" \
-	    -s \
-	      "$${PWD}/$${_file}" \
-	     -o \
-	    "$${PWD}/$${_file%.md}.html"; \
-	done
+	    -o \
+	      "$${PWD}/$${_file%.md}.html"; \
+	done; \
 	for _file in $(DOCS_RST_FILES); do \
 	  _msg=( \
 	    "Processing $${_file}" \
@@ -227,7 +237,8 @@ publish-gh-pages:
 	  push \
 	    "origin" \
 	    "gh-pages" \
-	    --force
+	    --force || \
+	true
 
 uninstall: uninstall-man
 

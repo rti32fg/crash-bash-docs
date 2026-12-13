@@ -24,15 +24,6 @@
 [comment]: <> (with this program.)
 [comment]: <> (If not, see <https://www.gnu.org/licenses/>.)
 
----
-title: "Crash Bash documentation"
-lang: en
-header-includes:
-  - '<meta property="og:title" content="Crash Bash documentation" />'
-  - '<meta property="og:description" content="Crash Bash library documentation." />'
-  - '<meta property="og:url" content="https://themartiancompany/github.io/crash-bash-docs" />'
-  - '<style>:root { color-scheme: light dark; } body { font-family system-ui sans-serif; max-width: 70ch margin: 2rem auto; padding 0 1rem; } pre, code { background: #8882 padding: .2em .4em; border-radius 4px; }</style>'
----
 
 # Crash Bash documentation
 
